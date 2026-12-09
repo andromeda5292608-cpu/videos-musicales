@@ -12,6 +12,9 @@
     h1 { font-size: 1.15rem; font-weight: 600; letter-spacing: .04em; text-align: center; margin: 0 0 4px; }
     p { margin: 0 0 16px; opacity: .75; font-size: .9rem; text-align: center; }
     video { width: min(100%, 1100px); aspect-ratio: 16 / 9; max-height: 80dvh; background: #000; border-radius: 12px; }
+    .dl { display: inline-block; margin-top: 18px; padding: 16px 34px; font-size: 1.25rem; font-weight: 700; color: #0b0b0b; background: linear-gradient(180deg,#ffd86b,#e0a91a); border-radius: 999px; text-decoration: none; box-shadow: 0 6px 18px rgba(224,169,26,.35); max-width: 100%; }
+    .dl:active { transform: scale(.98); }
+    .hint { margin-top: 12px; font-size: .85rem; opacity: .7; text-align: center; max-width: 360px; }
   </style>
 </head>
 <body>
@@ -22,6 +25,8 @@
       Tu navegador no puede reproducir el video.
       <a href="albert-luis-palabras-vanas-horizontal-no-pago-v1.mp4">Abrir el MP4</a>
     </video>
+    <a class="dl" href="albert-luis-palabras-vanas-horizontal-no-pago-v1.mp4" download="Albert-Luis-Palabras-Vanas-Horizontal-NO-PAGO.mp4">⬇ Descargar video</a>
+    <div class="hint">Si no descarga, mantén presionado el botón y elige «Descargar enlace».</div>
   </main>
 </body>
 </html>
